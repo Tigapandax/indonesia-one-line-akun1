@@ -4,8 +4,10 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Revised after a shrink pass: same dawn-stall scene, fewer words, the
+// closing turn kept.
 const ENTRY =
-  "Come hungry to Yogyakarta: eat rendang with your hands at a dawn market stall while gamelan drifts over mist-blue rice fields, and Indonesia will feed you before it shows you a single beach.";
+  "Come hungry: in Yogyakarta you'll eat rendang with your hands at a dawn stall, gamelan over mist-blue rice fields — Indonesia feeds you before it shows you a beach.";
 
 function validate(text: string): void {
   if (typeof text !== "string" || text.trim().length === 0) {
